@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 .venv/
 index/
+.pytest_cache/
+*.jsonl
+*.egg-info/
+.DS_Store
